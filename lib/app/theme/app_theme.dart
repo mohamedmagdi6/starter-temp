@@ -4,8 +4,6 @@ import 'typography.dart';
 
 /// Application theme configuration
 class AppTheme {
-
-  AppTheme._();
   AppTheme();
 
   /// Light theme

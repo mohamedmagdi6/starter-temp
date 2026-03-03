@@ -1,15 +1,15 @@
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
+import 'package:starter_temp/app/config/env.dart';
 import '../../features/sample/presentation/screens/sample_screen.dart';
 import 'routes.dart';
 
 /// Application router configuration using go_router
 class AppRouter {
-
   AppRouter() {
     _router = GoRouter(
       initialLocation: Routes.sample,
-      debugLogDiagnostics: true,
+      debugLogDiagnostics: Env.instance.enableLogs == true,
       routes: [
         GoRoute(
           path: Routes.sample,
